@@ -2,7 +2,7 @@
  * Standalone test for Bloxberg certificate verification
  * ======================================================
  *
- * This file demonstrates how to use @bloxberg-org/cert-verifier-js from outside the repo
+ * This file demonstrates how to use @bloxberg-org/cert-verifier-js-bloxberg from outside the repo
  * with production imports and relies on chain detection logic in @bloxberg-org/jsonld-signatures-merkleproof2019
  *
  * HOW TO RUN:
@@ -30,8 +30,8 @@
  * PRODUCTION USAGE:
  * -----------------
  * Outside this repo, you would install the package and import like this:
- *   npm install @bloxberg-org/cert-verifier-js
- *   import { Certificate, VERIFICATION_STATUSES } from '@bloxberg-org/cert-verifier-js';
+ *   npm install @bloxberg-org/cert-verifier-js-bloxberg
+ *   import { Certificate, VERIFICATION_STATUSES } from '@bloxberg-org/cert-verifier-js-bloxberg';
  *
  * Note: This test uses CommonJS require to load from built dist folder (Node.js build)
  */
@@ -173,7 +173,7 @@ async function verifyBloxbergCertificate() {
 // Run the verification
 console.log('=' .repeat(60));
 console.log('🧪 Bloxberg Certificate Verification Test');
-console.log('Testing @bloxberg-org/cert-verifier-js with bloxberg chain support');
+console.log('Testing @bloxberg-org/cert-verifier-js-bloxberg with bloxberg chain support');
 console.log('=' .repeat(60) + '\n');
 
 verifyBloxbergCertificate()

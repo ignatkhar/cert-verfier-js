@@ -1,15 +1,15 @@
 {
-  "name": "@ignatkhar/cert-verifier-js",
+  "name": "@bloxberg-org/cert-verifier-js-bloxberg",
   "version": "1.3.0",
   "description": "Javascript library for verifying Blockcerts",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ignatkhar/cert-verifier-js.git"
+    "url": "git+https://github.com/bloxberg-org/cert-verifier-js-bloxberg.git"
   },
   "bugs": {
-    "url": "https://github.com/ignatkhar/cert-verifier-js/issues"
+    "url": "https://github.com/bloxberg-org/cert-verifier-js-bloxberg/issues"
   },
-  "homepage": "https://github.com/ignatkhar/cert-verifier-js#readme",
+  "homepage": "https://github.com/bloxberg-org/cert-verifier-js-bloxberg#readme",
   "main": "dist/verifier/index.js",
   "module": "dist/verifier-es/index.js",
   "node": "dist/verifier-node/index.js",
@@ -37,17 +37,19 @@
     "clean:lib:ts": "rimraf lib/\"**\"/*.ts",
     "lint": "eslint . --ext .ts",
     "semantic-release": "HUSKY=0 semantic-release",
-    "prepare": "husky install"
+    "build:dist": "rimraf dist && npm run build:esm && npm run build:iife && npm run build:node && npm run dts:bundle",
+    "prepublishOnly": "npm run build:dist",
+    "prepare": "node -e \"if (!process.env.CI) require('child_process').execSync('husky install', { stdio: 'inherit' })\""
   },
   "publishConfig": {
     "access": "public"
   },
-  "author": "ignatkhar",
+  "author": "bloxberg-org",
   "license": "MIT",
   "dependencies": {
     "@blockcerts/ecdsa-secp256k1-signature-2019": "^0.1.8",
     "@blockcerts/ecdsa-secp256k1-verification-key-2019": "^0.1.9",
-    "@ignatkhar/explorer-lookup": "file:../explorer-lookup",
+    "@bloxberg-org/explorer-lookup": "1.2.1",
     "@blockcerts/hashlink-verifier": "^2.0.0",
     "@blockcerts/schemas": "^3.9.0",
     "@did-core/did-ld-json": "npm:@blockcerts/did-ld-json@^0.1.2",
@@ -69,7 +71,7 @@
     "jsonld": "8.3.3",
     "jsonld-checker": "npm:@blockcerts/jsonld-checker@^0.1.9",
     "jsonld-signatures": "^11.5.0",
-    "@ignatkhar/jsonld-signatures-merkleproof2019": "file:../jsonld-signatures-merkleproof2019",
+    "@bloxberg-org/jsonld-signatures-merkleproof2019": "1.3.0",
     "lodash.clonedeep": "^4.5.0",
     "secp256k1": "^5.0.0",
     "sha256": "^0.2.0"
