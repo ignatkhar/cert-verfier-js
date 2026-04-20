@@ -1,0 +1,25 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://ns.did.ai/suites/secp256k1-2019/v1"
+  ],
+  "id": "https://www.blockcerts.org/samples/3.0/status-list-2021-suspension.json",
+  "issuer": "did:key:zQ3shWbMURApEGeYEYbyfMoPbuW5qCmM7gtWkwnhGf2LLkv2M",
+  "validFrom": "2023-04-17T14:20:19.643Z",
+  "type": [
+    "VerifiableCredential",
+    "BitstringStatusListCredential"
+  ],
+  "credentialSubject": {
+    "id": "https://www.blockcerts.org/samples/3.0/status-list-2021-suspension.json#list",
+    "type": "BitstringStatusList",
+    "encodedList": "H4sIAAAAAAAAA-3OQQ0AAAgEIJ_GsH9KY5ybkIAqAD6bdADgl04HAAAAAAAAAAAAAAAAgLsWQFhQ2QBAAAA"
+  },
+  "proof": {
+    "type": "EcdsaSecp256k1Signature2019",
+    "created": "2025-03-07T13:36:31.691Z",
+    "verificationMethod": "did:key:zQ3shWbMURApEGeYEYbyfMoPbuW5qCmM7gtWkwnhGf2LLkv2M#zQ3shWbMURApEGeYEYbyfMoPbuW5qCmM7gtWkwnhGf2LLkv2M",
+    "proofPurpose": "assertionMethod",
+    "jws": "eyJhbGciOiJFUzI1NksiLCJiNjQiOmZhbHNlLCJjcml0IjpbImI2NCJdfQ..P5anf-CqL9ZT1r2BHxEXFc8m76Hse3cpmiiugfGpOA9z3Pq0EMv-F-RNp5t1OZ0l5gWFrjErG2RwmNTNxUtVmg"
+  }
+}
